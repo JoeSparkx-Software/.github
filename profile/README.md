@@ -6,6 +6,19 @@ JoeSparkx Software is home to small, focused projects built primarily in C#/.NET
 
 ## Projects
 
+### CFX Audio
+
+Free, open-source, native Linux audio enhancement powered by FxSound's DSP engine, built with Rust, libcosmic and PipeWire.
+
+- System-wide audio enhancement
+- Up to 31-band equalisation and custom presets
+- Real-time spectrum visualisation
+- Signed DEB and RPM packages
+
+**Currently in public alpha testing.**
+
+[Website](https://joesparkx-software.github.io/cfx-audio/) · [Repository](https://github.com/JoeSparkx-Software/CFX-Audio) · [Downloads](https://github.com/JoeSparkx-Software/CFX-Audio/releases) · [SourceForge](https://sourceforge.net/projects/cfx-audio/)
+
 ### Windows XIV Authenticator
 <p align="center">
   <img

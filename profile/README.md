@@ -13,9 +13,7 @@ Practical, native applications, tools and utilities built with a focus on making
 Free, open-source, native Linux audio enhancement powered by FxSound's DSP engine, with a purpose-built Rust/libcosmic interface and native PipeWire integration.
 
 <p align="center">
-  <a href="https://joesparkx-software.github.io/cfx-audio/">
-    <img src="CFX.png" alt="CFX Audio showing live spectrum visualisation, audio effects and the 31-band equaliser" width="720">
-  </a>
+  <a href="https://joesparkx-software.github.io/cfx-audio/"><img src="https://raw.githubusercontent.com/JoeSparkx-Software/joesparkx-software.github.io/main/cfx-audio/assets/cfx-banner.png" alt="CFX Audio — system-wide audio enhancement for Linux, featuring Nancy the cat" width="720"></a>
 </p>
 
 - System-wide audio enhancement for music, games, browsers and other applications
@@ -32,46 +30,42 @@ Licensed under AGPL-3.0-or-later.
 
 ---
 
-### Windows XIV Authenticator
+### Linux XIV Authenticator
+
 <p align="center">
-  <img
-    src="https://github.com/JoeSparkx-Software/WindowsXIV-Authenticator/blob/main/WindowsXIVAuthenticator/assets/JSSAuthenticatorpic.png?raw=true"
-    alt="Windows XIV Authenticator"
-    width="420"
-  />
+  <a href="https://joesparkx-software.github.io/linux-xiv-authenticator/"><img src="https://raw.githubusercontent.com/JoeSparkx-Software/joesparkx-software.github.io/main/linux-xiv-authenticator/assets/lxivauthenticator.png" alt="Linux XIV Authenticator — secure desktop OTP for Linux" width="720"></a>
 </p>
-A lightweight native Windows authenticator built for use with XIVLauncher.
 
-Features include:
+Free, open-source desktop authenticator for Final Fantasy XIV, built in Rust with Iced.
 
-- TOTP authentication code generation
-- Direct OTP handoff to XIVLauncher
-- Launch XIVLauncher and send a fresh OTP automatically
-- QR code import from image files
-- QR code import directly from the Windows clipboard
-- Google Authenticator export support
-- Secure local secret storage using Windows DPAPI
-- Optional Windows Hello verification
-- Built-in stable release update checking
-- Installer and portable builds
+- Local six-digit TOTP generation and live countdown
+- Encrypted vault with passphrase or optional TPM 2.0 protection
+- QR image and compatible Google Authenticator export import
+- Direct OTP handoff to XIVLauncher and launch-and-send workflow
+- Native X11 and Wayland support; DEB and RPM packages
 
-[Source code](https://github.com/JoeSparkx-Software/WindowsXIV-Authenticator) · [Downloads](https://github.com/JoeSparkx-Software/WindowsXIV-Authenticator/releases)
+Licensed under AGPL-3.0-or-later.
+
+[Website](https://joesparkx-software.github.io/linux-xiv-authenticator/) · [Install with APT](https://joesparkx-software.github.io/LinuxXIV-Authenticator-APT/) · [Source code](https://github.com/JoeSparkx-Software/LinuxXIV-Authenticator) · [Downloads](https://github.com/JoeSparkx-Software/LinuxXIV-Authenticator/releases)
 
 ---
 
-### Windows XIV Authenticator XL Provider
+### Windows XIV Authenticator
 
-[![Windows XIV Authenticator XL Provider](https://github.com/JoeSparkx-Software/.github/blob/main/profile/otpprovider.png)](https://github.com/JoeSparkx-Software/WindowsXIVAuthenticator-XLProvider)
+<p align="center">
+  <a href="https://joesparkx-software.github.io/windows-xiv-authenticator/"><img src="https://raw.githubusercontent.com/JoeSparkx-Software/joesparkx-software.github.io/main/windows-xiv-authenticator/assets/windows-xiv-banner.png" alt="Windows XIV Authenticator — secure desktop OTP for Windows" width="720"></a>
+</p>
 
-A small OTP provider DLL for XIVLauncher that lets it fetch one-time passwords from [Windows XIV Authenticator](https://github.com/JoeSparkx-Software/WindowsXIV-Authenticator).
+A free, native Windows desktop authenticator for Final Fantasy XIV and XIVLauncher.
 
-I built my own authenticator integration as the first test case for the provider system and confirmed the full flow works end to end:
+- Local six-digit TOTP generation and QR import, including compatible Google Authenticator exports
+- Direct OTP handoff and launch-and-send workflow for XIVLauncher
+- Version 2: TPM-backed encrypted vault, Windows Hello unlock and local CLI
+- Windows 11 x64 with TPM 2.0 and Windows Hello; legacy 1.0.x releases use DPAPI for compatibility
 
-**XIVLauncher → Provider DLL → Windows XIV Authenticator → Windows Hello → OTP → Login**
+Free to use and source available (see the project's licence).
 
-The provider repo also includes a simple example implementation so anyone wanting to support another authenticator can fork it or copy the sample and wire in their own provider.
-
-[Provider DLL](https://github.com/JoeSparkx-Software/WindowsXIVAuthenticator-XLProvider) · [Windows XIV Authenticator](https://github.com/JoeSparkx-Software/WindowsXIV-Authenticator/releases)
+[Website](https://joesparkx-software.github.io/windows-xiv-authenticator/) · [Source code](https://github.com/JoeSparkx-Software/WindowsXIV-Authenticator) · [Downloads](https://github.com/JoeSparkx-Software/WindowsXIV-Authenticator/releases)
 
 ---
 
@@ -103,7 +97,7 @@ If you find them useful and want to support further development, you can do so t
 
 Security issues should be reported through the relevant project's GitHub repository where possible.
 
-For Windows XIV Authenticator, no authenticator secrets, account credentials, telemetry, or usage data are sent to JoeSparkx Software.
+Both XIV authenticators generate codes locally and keep their vaults on the user's device. Keep an independent authenticator as a backup.
 
 ---
 
